@@ -1,4 +1,4 @@
 :HL["/furniture-panel/_next/static/chunks/1uq_la8otbpzt.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"NJrvSt8nftpyP52SZEnHp","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"1nc0bAZAhwEY00ql_wHLa","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
